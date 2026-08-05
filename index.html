@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Modern Image Gallery</title>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+            rel="stylesheet">
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <header>
+            <h1> Modern Image Gallery </h1>
+
+        </header>
+
+        <section class="filter-section">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="nature">
+                Nature
+            </button>
+
+            <button class="filter-btn" data-filter="city">
+                City
+            </button>
+
+            <button class="filter-btn" data-filter="animals">
+                Animals
+            </button>
+
+            <button class="filter-btn" data-filter="travel">
+                Travel
+            </button>
+
+        </section>
+
+        <section class="gallery">
+
+            <div class="gallery-item nature">
+                <img src="images/nature1.jpg" alt="Nature 1">
+                <div class="overlay">
+                    <h3>Nature</h3>
+                    <button class="view-btn">
+                        View
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item nature">
+                <img src="images/nature2.jpg" alt="Nature 2">
+                <div class="overlay">
+                    <h3>River</h3>
+                    <button class="view-btn">
+                        View
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item city">
+                <img src="images/city1.jpg" alt="City 1">
+                <div class="overlay">
+                    <h3>City</h3>
+                    <button class="view-btn">
+                        View
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item city">
+                <img src="images/city2.jpg" alt="City 2">
+                <div class="overlay">
+                    <h3>Night City</h3>
+                    <button class="view-btn">
+                        View
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item animals">
+                <img src="images/animal1.jpg" alt="Animal 1">
+                <div class="overlay">
+                    <h3>Lion</h3>
+                    <button class="view-btn">
+                        View
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item animals">
+                <img src="images/animal2.jpg" alt="Animal 2">
+                <div class="overlay">
+                    <h3>Dear</h3>
+                    <button class="view-btn">
+                        View
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item travel">
+                <img src="images/travel1.jpg" alt="Travel 1">
+                <div class="overlay">
+                    <h3>Hills</h3>
+                    <button class="view-btn">
+                        View
+                    </button>
+                </div>
+            </div>
+
+            <div class="gallery-item travel">
+                <img src="images/travel2.jpg" alt="Travel 2">
+                <div class="overlay">
+                    <h3>Port</h3>
+                    <button class="view-btn">
+                        View
+                    </button>
+                </div>
+            </div>
+
+        </section>
+
+        <div class="lightbox">
+
+            <span class="close-btn">
+                &times;
+            </span>
+
+            <button class="prev">
+                &#10094;
+            </button>
+
+            <img class="lightbox-img" src alt>
+
+            <button class="next">
+                &#10095;
+            </button>
+
+            <div class="image-number">
+                1 / 8
+            </div>
+
+            <div class="image-title">
+                Image Title
+            </div>
+
+        </div>
+
+        <footer>
+            <p>
+                &copy; 2026 Modern Image Gallery By Nikhil verma
+            </p>
+        </footer>
+
+        <script src="script.js"></script>
+
+    </body>
+</html>
